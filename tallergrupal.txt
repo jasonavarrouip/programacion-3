@@ -1,0 +1,18 @@
+repositorio-colaborativo/
+│
+├── src/
+│   └── paquete/
+│       ├── __init__.py
+│       ├── operaciones_matematicas.py   # Módulo 1: operaciones matemáticas
+│       ├── cuento.py                    # Módulo 2: impresión de un cuento
+│       └── utilidades.py                # Módulo 3: funcionalidades de apoyo (ej. validación de datos)
+│
+├── tests/
+│   ├── test_operaciones.py
+│   └── test_cuento.py
+│
+├── docs/                                # Documentación adicional (opcional)
+├── .gitignore
+├── README.md
+├── requirements.txt
+└── pyproject.toml                       # Metadatos y configuración del proyecto
